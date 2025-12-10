@@ -1,0 +1,14 @@
+[project]
+name = "ehttp"
+version = "0.1.0"
+description = "A faster, custom protocol to achieve both stability and speed in APIs"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.32.5",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.8",
+]
